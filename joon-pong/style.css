@@ -1,0 +1,53 @@
+@font-face{
+  font-family: "PS2P";
+  src: url("./PressStart2P-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #000;
+  overflow: hidden;
+}
+
+.wrap{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;      /* center vertically */
+  justify-content: center;  /* center horizontally */
+  padding-top: 0;
+  position: relative;
+  touch-action: none;
+}
+
+canvas{
+  display: block;
+  image-rendering: pixelated;
+  outline: none;
+  touch-action: none;
+}
+
+.hint{
+  position: fixed;
+  top: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.75);
+  font-family: "PS2P", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  user-select: none;
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.02);
+}
+.hint:hover{
+  border-color: rgba(255,255,255,0.24);
+  color: rgba(255,255,255,0.9);
+}
